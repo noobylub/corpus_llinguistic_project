@@ -1,0 +1,15 @@
+# Data/model outputs
+COHA/
+saved_models/
+period_sentences/
+
+# Python
+__pycache__/
+*.py[cod]
+.myenv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
