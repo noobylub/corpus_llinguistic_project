@@ -1,5 +1,6 @@
 # Quick Start
 
+Paper: https://docs.google.com/document/d/1b6fzYtdfxtDF2Q1FAmDh-kWrFqgK1a84FkGDxBfFtrM/edit?usp=sharing
 ## 1) Create and activate virtual environment
 
 ```bash
