@@ -1,4 +1,4 @@
-# Quick Start
+# 'Help' Has the word lost its meaning over the ages
 
 Paper: https://docs.google.com/document/d/1LfkyHpZf5VOdTgHj8nkzNpQQRn5MQSpecSC97LVf8qk/edit?usp=sharing
 ## 1) Create and activate virtual environment
